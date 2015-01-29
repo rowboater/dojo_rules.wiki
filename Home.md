@@ -5,4 +5,5 @@ Check out our [preferred rules](rules)!
 All members should read the rules
 [deadly vipers](https://github.com/deadlyvipers)
 
-![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)(http://travis-ci.org/rails/arel)
+![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)
+![Build Status](http://travis-ci.org/rails/arel)
